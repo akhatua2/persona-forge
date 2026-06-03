@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "persona-forge",
+  "description": "Personalize your Claude Code agent from your own usage history — build a persona, generate a tuned skill, and keep it learning.",
+  "owner": {
+    "name": "Arpan Khatua"
+  },
+  "plugins": [
+    {
+      "name": "persona-forge",
+      "description": "Turn your own Claude Code history into a personalized, self-updating coding-agent skill. Builds an evidence-grounded persona, generates a 'working-with-you' skill tuned to keep you in flow, and keeps learning from your newest sessions.",
+      "source": "./plugins/persona-forge",
+      "category": "productivity",
+      "author": {
+        "name": "Arpan Khatua"
+      }
+    }
+  ]
+}

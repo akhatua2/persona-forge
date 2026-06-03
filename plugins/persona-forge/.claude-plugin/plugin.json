@@ -1,0 +1,12 @@
+{
+  "name": "persona-forge",
+  "description": "Turn your own Claude Code history into a personalized, self-updating coding-agent skill. Analyzes your transcripts to build an evidence-grounded persona, generates a 'working-with-you' skill tuned to keep you in flow, and keeps learning from your newest sessions over time.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Arpan Khatua"
+  },
+  "keywords": ["persona", "personalization", "skills", "agent", "productivity", "self-improving"],
+  "commands": "./commands",
+  "skills": "./skills",
+  "hooks": "./hooks/hooks.json"
+}
